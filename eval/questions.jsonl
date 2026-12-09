@@ -1,0 +1,30 @@
+{"id": "q01", "stId": "R-HSA-9612973", "question": "How many genes are in Autophagy?", "expectedGenes": 158, "expectedChildPathways": 8, "expectedCitation": "R-HSA-9612973"}
+{"id": "q02", "stId": "R-HSA-1640170", "question": "What is the gene count for Cell Cycle?", "expectedGenes": 646, "expectedChildPathways": 120, "expectedCitation": "R-HSA-1640170"}
+{"id": "q03", "stId": "R-HSA-1500931", "question": "How many genes does Cell-Cell communication involve?", "expectedGenes": 326, "expectedChildPathways": 29, "expectedCitation": "R-HSA-1500931"}
+{"id": "q04", "stId": "R-HSA-8953897", "question": "Cellular responses to stimuli: how many genes does it contain?", "expectedGenes": 872, "expectedChildPathways": 54, "expectedCitation": "R-HSA-8953897"}
+{"id": "q05", "stId": "R-HSA-4839726", "question": "How many genes are in Chromatin organization?", "expectedGenes": 345, "expectedChildPathways": 19, "expectedCitation": "R-HSA-4839726"}
+{"id": "q06", "stId": "R-HSA-9909396", "question": "What is the gene count for Circadian clock?", "expectedGenes": 147, "expectedChildPathways": 3, "expectedCitation": "R-HSA-9909396"}
+{"id": "q07", "stId": "R-HSA-1266738", "question": "How many genes does Developmental Biology involve?", "expectedGenes": 1521, "expectedChildPathways": 86, "expectedCitation": "R-HSA-1266738"}
+{"id": "q08", "stId": "R-HSA-8963743", "question": "Digestion and absorption: how many genes does it contain?", "expectedGenes": 27, "expectedChildPathways": 5, "expectedCitation": "R-HSA-8963743"}
+{"id": "q09", "stId": "R-HSA-1643685", "question": "How many genes are in Disease?", "expectedGenes": 2511, "expectedChildPathways": 777, "expectedCitation": "R-HSA-1643685"}
+{"id": "q10", "stId": "R-HSA-73894", "question": "What is the gene count for DNA Repair?", "expectedGenes": 344, "expectedChildPathways": 58, "expectedCitation": "R-HSA-73894"}
+{"id": "q11", "stId": "R-HSA-69306", "question": "How many genes does DNA Replication involve?", "expectedGenes": 152, "expectedChildPathways": 16, "expectedCitation": "R-HSA-69306"}
+{"id": "q12", "stId": "R-HSA-9748784", "question": "Drug ADME: how many genes does it contain?", "expectedGenes": 108, "expectedChildPathways": 3, "expectedCitation": "R-HSA-9748784"}
+{"id": "q13", "stId": "R-HSA-1474244", "question": "How many genes are in Extracellular matrix organization?", "expectedGenes": 319, "expectedChildPathways": 11, "expectedCitation": "R-HSA-1474244"}
+{"id": "q14", "stId": "R-HSA-74160", "question": "What is the gene count for Gene expression (Transcription)?", "expectedGenes": 1476, "expectedChildPathways": 131, "expectedCitation": "R-HSA-74160"}
+{"id": "q15", "stId": "R-HSA-109582", "question": "How many genes does Hemostasis involve?", "expectedGenes": 737, "expectedChildPathways": 34, "expectedCitation": "R-HSA-109582"}
+{"id": "q16", "stId": "R-HSA-168256", "question": "Immune System: how many genes does it contain?", "expectedGenes": 2496, "expectedChildPathways": 225, "expectedCitation": "R-HSA-168256"}
+{"id": "q17", "stId": "R-HSA-1430728", "question": "How many genes are in Metabolism?", "expectedGenes": 2162, "expectedChildPathways": 321, "expectedCitation": "R-HSA-1430728"}
+{"id": "q18", "stId": "R-HSA-392499", "question": "What is the gene count for Metabolism of proteins?", "expectedGenes": 2068, "expectedChildPathways": 121, "expectedCitation": "R-HSA-392499"}
+{"id": "q19", "stId": "R-HSA-8953854", "question": "How many genes does Metabolism of RNA involve?", "expectedGenes": 732, "expectedChildPathways": 42, "expectedCitation": "R-HSA-8953854"}
+{"id": "q20", "stId": "R-HSA-397014", "question": "Muscle contraction: how many genes does it contain?", "expectedGenes": 204, "expectedChildPathways": 8, "expectedCitation": "R-HSA-397014"}
+{"id": "q21", "stId": "R-HSA-112316", "question": "How many genes are in Neuronal System?", "expectedGenes": 405, "expectedChildPathways": 74, "expectedCitation": "R-HSA-112316"}
+{"id": "q22", "stId": "R-HSA-1852241", "question": "What is the gene count for Organelle biogenesis and maintenance?", "expectedGenes": 320, "expectedChildPathways": 14, "expectedCitation": "R-HSA-1852241"}
+{"id": "q23", "stId": "R-HSA-5357801", "question": "How many genes does Programmed Cell Death involve?", "expectedGenes": 199, "expectedChildPathways": 40, "expectedCitation": "R-HSA-5357801"}
+{"id": "q24", "stId": "R-HSA-9609507", "question": "Protein localization: how many genes does it contain?", "expectedGenes": 309, "expectedChildPathways": 2, "expectedCitation": "R-HSA-9609507"}
+{"id": "q25", "stId": "R-HSA-1474165", "question": "How many genes are in Reproduction?", "expectedGenes": 125, "expectedChildPathways": 6, "expectedCitation": "R-HSA-1474165"}
+{"id": "q26", "stId": "R-HSA-9709957", "question": "What is the gene count for Sensory Perception?", "expectedGenes": 633, "expectedChildPathways": 14, "expectedCitation": "R-HSA-9709957"}
+{"id": "q27", "stId": "R-HSA-162582", "question": "How many genes does Signal Transduction involve?", "expectedGenes": 2547, "expectedChildPathways": 397, "expectedCitation": "R-HSA-162582"}
+{"id": "q28", "stId": "R-HSA-382551", "question": "Transport of small molecules: how many genes does it contain?", "expectedGenes": 711, "expectedChildPathways": 61, "expectedCitation": "R-HSA-382551"}
+{"id": "q29", "stId": "R-HSA-5653656", "question": "How many genes are in Vesicle-mediated transport?", "expectedGenes": 770, "expectedChildPathways": 36, "expectedCitation": "R-HSA-5653656"}
+{"id": "q30", "stId": null, "question": "How many top-level human pathways does Reactome release 98 have?", "expectedGenes": null, "expectedChildPathways": null, "expectedCount": 29, "expectedCitation": "R-HSA-1430728"}
