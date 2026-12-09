@@ -1,7 +1,6 @@
 # AI usage
 
-This repository was built with AI assistance, and saying so plainly is part of
-using it responsibly.
+This repository was built with AI assistance.
 
 What was AI-assisted:
 
@@ -15,10 +14,9 @@ What the repository owner did and still has to do:
 - rewrite documentation in their own words before publishing it
 - write and send any message to an upstream project personally
 
-No AI system posts to issue trackers, forums or pull requests on the owner's
-behalf. Projects such as MDAnalysis require disclosure and reserve the right to
-reject AI-generated contributions from new contributors; that rule is respected
-here.
+Only the owner posts to issue trackers, forums or pull requests. The owner follows upstream rules such as MDAnalysis's, which require
+disclosure and let maintainers reject AI-generated contributions from new
+contributors.
 
-If you are reviewing a contribution derived from this repository, assume AI help
-was involved and judge the code on its own merits.
+If you review a contribution based on this repo, assume AI was used and evaluate
+the code directly.
