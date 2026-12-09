@@ -1,14 +1,13 @@
 # reactome-mcp
 
-An MCP server that lets an AI host ask questions about biological pathways in
-Reactome. Four tools, read-only, no API key.
+An MCP server for querying Reactome biological pathways. Four tools, read-only, no API key.
 
 Reactome publishes two open services this server uses:
 
 - `ContentService` for search, pathway records and participants
 - `AnalysisService` for over-representation analysis of a gene list
 
-Neither service requires an API key. The client sends one
+Both upstream APIs are public. The client sends one
 request at a time and retries three times on network errors.
 
 ## Tools
@@ -64,13 +63,16 @@ A captured run against the live service is in [docs/DEMO.md](docs/DEMO.md).
 
 ## Limits
 
-The server only reads. It does not cache responses. Results are trimmed for a chat context: summaries stop at 800
+Requests are GET and analysis POST only; nothing is written back. Responses
+are not cached. Results are trimmed for a chat context: summaries stop at 800
 characters and participant lists return a sample, not the full set.
 
 ## Why this exists
 
-Reactome sits under Open Genome Informatics, a GSoC umbrella. It prototypes Reactome pathway tools for an OGI GSoC project. It is not affiliated
-with or endorsed by Reactome or OGI.
+Reactome publishes an official MCP server, [reactome/reactome-mcp](https://github.com/reactome/reactome-mcp),
+with 59 tools. This is a smaller Python client for learning the two REST APIs
+before reading that codebase. Not affiliated with or endorsed by Reactome or
+OGI.
 
 ## AI disclosure
 
