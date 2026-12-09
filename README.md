@@ -8,7 +8,7 @@ Reactome publishes two open services this server uses:
 - `ContentService` for search, pathway records and participants
 - `AnalysisService` for over-representation analysis of a gene list
 
-Both are public and rate-friendly for small volumes. The client sends one
+Neither service requires an API key. The client sends one
 request at a time and retries three times on network errors.
 
 ## Tools
@@ -36,7 +36,7 @@ pip install -e .
 python -m reactome_mcp
 ```
 
-The server speaks MCP over stdio, which is what desktop hosts expect.
+The server speaks MCP over stdio.
 
 Claude Desktop style config:
 
@@ -60,18 +60,17 @@ pytest                 # adds live calls to reactome.org and a stdio round trip
 
 The live suite needs outbound HTTPS to `reactome.org`. It takes a few seconds.
 
+A captured run against the live service is in [docs/DEMO.md](docs/DEMO.md).
+
 ## Limits
 
-Read-only by design. There is no write path, no authentication and no caching
-layer. Results are trimmed for a chat context: summaries stop at 800 characters
-and participant lists return a sample, not the full set.
+The server only reads. It does not cache responses. Results are trimmed for a chat context: summaries stop at 800
+characters and participant lists return a sample, not the full set.
 
 ## Why this exists
 
-Reactome is one of the organizations under Open Genome Informatics, a GSoC
-umbrella. This repository is a small, honest first step toward the kind of
-pathway tooling those projects ask for. It is not affiliated with or endorsed by
-Reactome or OGI.
+Reactome sits under Open Genome Informatics, a GSoC umbrella. It prototypes Reactome pathway tools for an OGI GSoC project. It is not affiliated
+with or endorsed by Reactome or OGI.
 
 ## AI disclosure
 
