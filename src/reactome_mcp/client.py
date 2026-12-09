@@ -68,7 +68,10 @@ class ReactomeClient:
                 with urllib.request.urlopen(
                     request, timeout=self.timeout, context=context
                 ) as response:
-                    return json.loads(response.read().decode("utf-8"))
+                    payload = response.read().decode("utf-8")
+                    if accept.startswith("text/"):
+                        return payload.strip()
+                    return json.loads(payload)
             except (urllib.error.URLError, TimeoutError, ValueError, ssl.SSLError) as exc:
                 last_error = exc
                 if attempt < self.retries - 1:
@@ -189,6 +192,26 @@ class ReactomeClient:
             "identifiersNotFound": payload.get("identifiersNotFound"),
             "top": rows,
         }
+
+
+    def database_version(self) -> str:
+        """Current Reactome release, for example "98"."""
+        return str(
+            self._request("/ContentService/data/database/version", accept="text/plain")
+        )
+
+    def top_level_pathways(self, species: str = "Homo sapiens") -> list[dict]:
+        """The 29 or so top-level pathways Reactome publishes for a species."""
+        payload = self._request(
+            "/ContentService/data/pathways/top/" + urllib.parse.quote(species)
+        )
+        if not isinstance(payload, list):
+            raise ReactomeError("unexpected top-level pathway payload")
+        return [
+            {"stId": row.get("stId"), "name": _strip_markup(row.get("displayName"))}
+            for row in payload
+            if isinstance(row, dict)
+        ]
 
     def contained_events(self, st_id: str) -> list[dict]:
         """Immediate children of a pathway. The endpoint mixes dicts and stray ints."""

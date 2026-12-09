@@ -66,6 +66,10 @@ The live suite needs outbound HTTPS to `reactome.org`. It takes a few seconds.
 
 A captured run against the live service is in [docs/DEMO.md](docs/DEMO.md).
 
+`eval/top_level_counts.json` holds every top-level human pathway with its gene
+and child-pathway counts, generated from release 98. Rebuild it with
+`python eval/build_counts.py` when Reactome cuts a release.
+
 ## Limits
 
 Requests are GET and analysis POST only; nothing is written back. Responses

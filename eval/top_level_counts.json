@@ -1,0 +1,181 @@
+{
+  "databaseVersion": "98",
+  "generatedAt": "2026-12-09",
+  "count": 29,
+  "rows": [
+    {
+      "stId": "R-HSA-9612973",
+      "name": "Autophagy",
+      "genes": 158,
+      "childPathways": 8
+    },
+    {
+      "stId": "R-HSA-1640170",
+      "name": "Cell Cycle",
+      "genes": 646,
+      "childPathways": 120
+    },
+    {
+      "stId": "R-HSA-1500931",
+      "name": "Cell-Cell communication",
+      "genes": 326,
+      "childPathways": 29
+    },
+    {
+      "stId": "R-HSA-8953897",
+      "name": "Cellular responses to stimuli",
+      "genes": 872,
+      "childPathways": 54
+    },
+    {
+      "stId": "R-HSA-4839726",
+      "name": "Chromatin organization",
+      "genes": 345,
+      "childPathways": 19
+    },
+    {
+      "stId": "R-HSA-9909396",
+      "name": "Circadian clock",
+      "genes": 147,
+      "childPathways": 3
+    },
+    {
+      "stId": "R-HSA-1266738",
+      "name": "Developmental Biology",
+      "genes": 1521,
+      "childPathways": 86
+    },
+    {
+      "stId": "R-HSA-8963743",
+      "name": "Digestion and absorption",
+      "genes": 27,
+      "childPathways": 5
+    },
+    {
+      "stId": "R-HSA-1643685",
+      "name": "Disease",
+      "genes": 2511,
+      "childPathways": 777
+    },
+    {
+      "stId": "R-HSA-73894",
+      "name": "DNA Repair",
+      "genes": 344,
+      "childPathways": 58
+    },
+    {
+      "stId": "R-HSA-69306",
+      "name": "DNA Replication",
+      "genes": 152,
+      "childPathways": 16
+    },
+    {
+      "stId": "R-HSA-9748784",
+      "name": "Drug ADME",
+      "genes": 108,
+      "childPathways": 3
+    },
+    {
+      "stId": "R-HSA-1474244",
+      "name": "Extracellular matrix organization",
+      "genes": 319,
+      "childPathways": 11
+    },
+    {
+      "stId": "R-HSA-74160",
+      "name": "Gene expression (Transcription)",
+      "genes": 1476,
+      "childPathways": 131
+    },
+    {
+      "stId": "R-HSA-109582",
+      "name": "Hemostasis",
+      "genes": 737,
+      "childPathways": 34
+    },
+    {
+      "stId": "R-HSA-168256",
+      "name": "Immune System",
+      "genes": 2496,
+      "childPathways": 225
+    },
+    {
+      "stId": "R-HSA-1430728",
+      "name": "Metabolism",
+      "genes": 2162,
+      "childPathways": 321
+    },
+    {
+      "stId": "R-HSA-392499",
+      "name": "Metabolism of proteins",
+      "genes": 2068,
+      "childPathways": 121
+    },
+    {
+      "stId": "R-HSA-8953854",
+      "name": "Metabolism of RNA",
+      "genes": 732,
+      "childPathways": 42
+    },
+    {
+      "stId": "R-HSA-397014",
+      "name": "Muscle contraction",
+      "genes": 204,
+      "childPathways": 8
+    },
+    {
+      "stId": "R-HSA-112316",
+      "name": "Neuronal System",
+      "genes": 405,
+      "childPathways": 74
+    },
+    {
+      "stId": "R-HSA-1852241",
+      "name": "Organelle biogenesis and maintenance",
+      "genes": 320,
+      "childPathways": 14
+    },
+    {
+      "stId": "R-HSA-5357801",
+      "name": "Programmed Cell Death",
+      "genes": 199,
+      "childPathways": 40
+    },
+    {
+      "stId": "R-HSA-9609507",
+      "name": "Protein localization",
+      "genes": 309,
+      "childPathways": 2
+    },
+    {
+      "stId": "R-HSA-1474165",
+      "name": "Reproduction",
+      "genes": 125,
+      "childPathways": 6
+    },
+    {
+      "stId": "R-HSA-9709957",
+      "name": "Sensory Perception",
+      "genes": 633,
+      "childPathways": 14
+    },
+    {
+      "stId": "R-HSA-162582",
+      "name": "Signal Transduction",
+      "genes": 2547,
+      "childPathways": 397
+    },
+    {
+      "stId": "R-HSA-382551",
+      "name": "Transport of small molecules",
+      "genes": 711,
+      "childPathways": 61
+    },
+    {
+      "stId": "R-HSA-5653656",
+      "name": "Vesicle-mediated transport",
+      "genes": 770,
+      "childPathways": 36
+    }
+  ]
+}
