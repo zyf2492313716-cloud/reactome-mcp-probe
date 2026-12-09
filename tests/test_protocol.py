@@ -44,6 +44,7 @@ def test_server_exposes_four_tools():
         "search_pathways",
         "get_pathway",
         "list_participants",
+        "pathway_stats",
         "enrich_pathways",
     }
 

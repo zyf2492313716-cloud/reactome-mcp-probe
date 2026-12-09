@@ -129,3 +129,25 @@ def test_error_is_wrapped(client, monkeypatch):
 
     with pytest.raises(ReactomeError):
         client.get_pathway("R-HSA-1")
+
+
+def test_pathway_stats_deduplicates_genes(client, monkeypatch):
+    events = [
+        {"stId": "R-HSA-2", "displayName": "Child", "schemaClass": "Pathway"},
+        {"stId": "R-HSA-3", "displayName": "Reaction", "schemaClass": "Reaction"},
+        7,
+    ]
+    participants = [
+        {"refEntities": [{"identifier": "P1", "schemaClass": "ReferenceGeneProduct"}]},
+        {"refEntities": [{"identifier": "P1", "schemaClass": "ReferenceGeneProduct"}]},
+        {"refEntities": [{"identifier": "CHEBI:1", "schemaClass": "ReferenceMolecule"}]},
+    ]
+
+    def fake(path, *args, **kwargs):
+        return events if "containedEvents" in path else participants
+
+    monkeypatch.setattr(client, "_request", fake)
+    stats = client.pathway_stats("R-HSA-1")
+
+    assert stats["genes"] == 1
+    assert stats["childPathways"] == 1

@@ -59,6 +59,20 @@ def list_participants(st_id: str, limit: int = 25) -> dict:
 
 
 @SERVER.tool(
+    name="pathway_stats",
+    description=(
+        "Count genes and immediate child pathways for one pathway. Gene counts are "
+        "deduplicated by UniProt identifier."
+    ),
+)
+def pathway_stats(st_id: str) -> dict:
+    try:
+        return CLIENT.pathway_stats(st_id)
+    except ReactomeError as exc:
+        return {"error": str(exc)}
+
+
+@SERVER.tool(
     name="enrich_pathways",
     description=(
         "Over-representation analysis for a gene list (symbols, UniProt or Reactome ids). "

@@ -22,6 +22,11 @@ Name, species, release date, disease flag and a trimmed summary for one pathway.
 How many physical entities take part, how many distinct references they point
 to, and a sample of names.
 
+`pathway_stats(st_id)`
+Gene count (unique UniProt ids) and immediate child pathway count. Reactome
+aggregates participants, so the parent count already covers descendants; summing
+the child counts double counts shared genes.
+
 `enrich_pathways(genes, species, top)`
 Over-representation analysis for symbols, UniProt or Reactome ids. Pathways come
 back sorted by p-value with FDR.

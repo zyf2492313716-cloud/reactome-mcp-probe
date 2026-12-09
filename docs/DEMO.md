@@ -35,3 +35,13 @@ Captured on 2026-12-09 against the live Reactome service.
 - `R-HSA-73857` RNA Polymerase II Transcription p=9.05e-07 fdr=7.78e-05
 - `R-HSA-3700989` Transcriptional Regulation by TP53 p=1.26e-06 fdr=8.18e-05
 - `R-HSA-6804754` Regulation of TP53 Expression p=1.69e-06 fdr=8.79e-05
+
+## pathway_stats("R-HSA-69620")
+
+- genes: 272
+- child pathways: 17
+- `R-HSA-69615` G1/S DNA Damage Checkpoints
+- `R-HSA-69613` p53-Independent G1/S DNA Damage Checkpoint
+- `R-HSA-69601` Ubiquitin-Mediated Degradation of Phosphorylated Cdc25A
+- `R-HSA-69580` p53-Dependent G1/S DNA damage checkpoint
+- `R-HSA-69563` p53-Dependent G1 DNA Damage Response

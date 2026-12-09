@@ -189,3 +189,42 @@ class ReactomeClient:
             "identifiersNotFound": payload.get("identifiersNotFound"),
             "top": rows,
         }
+
+    def contained_events(self, st_id: str) -> list[dict]:
+        """Immediate children of a pathway. The endpoint mixes dicts and stray ints."""
+        payload = self._request(f"/ContentService/data/pathway/{st_id}/containedEvents")
+        if not isinstance(payload, list):
+            raise ReactomeError(f"unexpected containedEvents payload for {st_id}")
+        return [item for item in payload if isinstance(item, dict)]
+
+    def pathway_stats(self, st_id: str) -> dict:
+        """Gene count and child pathway count for one pathway.
+
+        Reactome already aggregates participants down the hierarchy, so counting
+        the parent is enough. Summing the child counts double counts shared genes:
+        for R-HSA-69620 that is 733 against 271 unique.
+        """
+        events = self.contained_events(st_id)
+        children = [
+            {
+                "stId": event.get("stId"),
+                "name": _strip_markup(event.get("displayName")),
+            }
+            for event in events
+            if event.get("schemaClass") == "Pathway"
+        ]
+
+        participants = self._request(f"/ContentService/data/participants/{st_id}")
+        genes = {
+            ref.get("identifier")
+            for entity in participants
+            for ref in (entity.get("refEntities") or [])
+            if ref.get("schemaClass") == "ReferenceGeneProduct" and ref.get("identifier")
+        }
+
+        return {
+            "stId": st_id,
+            "genes": len(genes),
+            "childPathways": len(children),
+            "childPathwaySample": children[:5],
+        }
