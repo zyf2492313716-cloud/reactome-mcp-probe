@@ -21,7 +21,7 @@ import urllib.parse
 import urllib.request
 
 BASE_URL = "https://reactome.org"
-USER_AGENT = "reactome-mcp/0.1 (+https://github.com/zyf2492313716-cloud/reactome-mcp)"
+USER_AGENT = "reactome-mcp/0.1 (+https://github.com/zyf2492313716-cloud/reactome-mcp-probe)"
 
 
 class ReactomeError(RuntimeError):

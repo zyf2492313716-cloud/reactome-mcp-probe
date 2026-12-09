@@ -6,6 +6,6 @@ Two weeks ago I wrote a read-only Reactome client, four functions, no dependenci
 
 I would like to spend this cycle on the Reactome MCP project, or on the pathway reasoning idea if that one is further along. I am not asking for a mentor commitment yet. What I want to know is whether the project is active this cycle, and which of the open pieces a newcomer could realistically finish in twelve weeks.
 
-The client is at github.com/zyf2492313716-cloud/reactome-mcp. Comments on it would be more useful to me than encouragement.
+The client is at github.com/zyf2492313716-cloud/reactome-mcp-probe. Comments on it would be more useful to me than encouragement.
 
 Yufeng
