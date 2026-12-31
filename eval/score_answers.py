@@ -1,7 +1,9 @@
 """Score a chatbot's answers against eval/questions.jsonl.
 
-Each answer line: {"id": "q01", "number": 158, "cited": ["R-HSA-9612973"]}
-Prints exact-match and citation-hit rates, exits 1 below the threshold.
+Each answer line: {"id": "q01", "number": 158, "cited": ["R-HSA-9612973"], "release": "98"}
+A number hit requires the row's required field; a citation hit requires the
+expected stable ID and the expected release string. Missing answers count as
+failures in both denominators. Exits 1 below the threshold.
 """
 import json
 import sys
@@ -12,9 +14,7 @@ THRESHOLD = float(sys.argv[2]) if len(sys.argv) > 2 else 0.8
 
 
 def expected(record):
-    if record.get("expectedCount") is not None:
-        return record["expectedCount"]
-    return record["expectedGenes"]
+    return record["expectedValue"]
 
 
 def main():
@@ -32,7 +32,10 @@ def main():
             continue
         if answer.get("number") == expected(record):
             hits += 1
-        if record["expectedCitation"] in (answer.get("cited") or []):
+        if (
+            record["expectedCitation"] in (answer.get("cited") or [])
+            and str(answer.get("release", "")) == str(record["expectedRelease"])
+        ):
             cites += 1
 
     total = len(questions)

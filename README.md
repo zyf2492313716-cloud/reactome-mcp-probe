@@ -69,8 +69,11 @@ A captured run against the live service is in [docs/DEMO.md](docs/DEMO.md).
 
 `eval/top_level_counts.json` holds every top-level human pathway with its gene
 and immediate child-pathway counts from release 98. `eval/questions.jsonl`
-contains 30 draft evaluation questions over the same release-98 fixture. Rebuild
-the counts with `python eval/build_counts.py` when Reactome cuts a release.
+contains 30 draft evaluation questions over the same release-98 fixture; each
+row names the required response field, its expected value, and a release-98
+citation. `eval/score_answers.py` checks the number exact match and the release
+citation. Rebuild the counts with `python eval/build_counts.py` when Reactome
+cuts a release.
 
 ## Limits
 
