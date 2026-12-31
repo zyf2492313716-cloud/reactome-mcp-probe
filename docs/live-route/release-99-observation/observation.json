@@ -1,0 +1,32 @@
+{
+  "observedAt": "2026-12-31",
+  "databaseVersion": "99",
+  "endpoint": "https://reactome.org/ContentService/data/query/enhanced/R-HSA-162582",
+  "responseFile": "enhanced_R-HSA-162582.json",
+  "responseBytes": 100096,
+  "responseSha256": "dd96c400b9620e8f4ceec8a2bcd3caffbde8db91d3113bfd91b5f8abc7a29161",
+  "directPathwayChildren": [
+    "R-HSA-9006934",
+    "R-HSA-9006936",
+    "R-HSA-372790",
+    "R-HSA-157118",
+    "R-HSA-195721",
+    "R-HSA-2028269",
+    "R-HSA-5358351",
+    "R-HSA-2586552",
+    "R-HSA-354192",
+    "R-HSA-9006931",
+    "R-HSA-5683057",
+    "R-HSA-9006925",
+    "R-HSA-9716542",
+    "R-HSA-9006927",
+    "R-HSA-165159",
+    "R-HSA-73887",
+    "R-HSA-9006335",
+    "R-HSA-9992347"
+  ],
+  "versionFile": "version.txt",
+  "versionBytes": 2,
+  "versionSha256": "8c1f1046219ddd216a023f792356ddf127fce372a72ec9b4cdac989ee5b0b455",
+  "versionEndpoint": "https://reactome.org/ContentService/data/database/version"
+}

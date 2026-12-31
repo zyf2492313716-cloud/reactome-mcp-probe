@@ -1,6 +1,6 @@
 # reactome-mcp
 
-An MCP server for querying Reactome biological pathways. Four tools, read-only, no API key.
+An MCP server for querying Reactome biological pathways. Five tools, read-only, no API key.
 
 Reactome publishes two open services this server uses:
 
@@ -65,7 +65,7 @@ pytest                 # adds live calls to reactome.org and a stdio round trip
 
 The live suite needs outbound HTTPS to `reactome.org`. It takes a few seconds.
 
-A captured run against the live service is in [docs/DEMO.md](docs/DEMO.md).
+A captured run against the live service is in [docs/DEMO.md](docs/DEMO.md). A saved regression report for two count questions through the upstream chatbot live route is in [docs/live-route/README.md](docs/live-route/README.md).
 
 `eval/top_level_counts.json` holds every top-level human pathway with its gene
 and immediate child-pathway counts from release 98. `eval/questions.jsonl`
@@ -74,6 +74,13 @@ row names the required response field, its expected value, and a release-98
 citation. `eval/score_answers.py` checks the number exact match and the release
 citation. Rebuild the counts with `python eval/build_counts.py` when Reactome
 cuts a release.
+
+The [release-98 reference archive](archive/release-98/README.md) stores the four
+official release-98 bulk downloads with SHA-256 checksums and a deterministic
+snapshot derived from them. It is a bulk-data archive, not a capture of
+historical ContentService HTTP responses. `eval/reference_release98.py` checks
+the 29-row fixture and the key counts (R-HSA-69620: 272 genes and 3 direct
+children; R-HSA-162582: 2547 genes and 17) offline without importing the client.
 
 ## Limits
 

@@ -1,0 +1,63 @@
+{
+  "archive": "Reactome release-98 reference archive",
+  "attribution": "Reactome Knowledgebase (https://reactome.org), release 98. Source data redistributed under CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/.",
+  "checks": {
+    "R-HSA-162582": {
+      "childPathways": 17,
+      "genes": 2547
+    },
+    "R-HSA-69620": {
+      "childPathways": 3,
+      "genes": 272
+    },
+    "topLevelFixture": "all 29 rows match eval/top_level_counts.json"
+  },
+  "kind": "derived reference snapshot from official release-98 bulk records; not captured historical HTTP responses",
+  "release": "98",
+  "retrievedOn": "2026-12-31",
+  "snapshot": {
+    "path": "reference_snapshot.json",
+    "pathwayCount": 33,
+    "sha256": "9a8c35f38f97d5862fe29a976e2bc23cea2af1936fa42f0b76f3346f800f6f32",
+    "topLevelPathwayCount": 29
+  },
+  "sourceFiles": [
+    {
+      "compression": "gzip",
+      "name": "ReactomePathways.txt",
+      "rawBytes": 1596703,
+      "rawSha256": "b8103a50d625ffb6acd18cddffcce0ceb0fdf36b19392d104c32bb1fcc7e2f9f",
+      "storedPath": "source/ReactomePathways.txt.gz",
+      "storedSha256": "67cf31f2b031278d1d24ff04e95b5b0a50b4e8bd2dd38d0d9e7da84bddc2613e",
+      "url": "https://reactome.org/download/98/ReactomePathways.txt"
+    },
+    {
+      "compression": "gzip",
+      "name": "ReactomePathwaysRelation.txt",
+      "rawBytes": 635604,
+      "rawSha256": "aa3609ee852442899b400bf4817b36311d820883ecd75259ed77531d93d8f1dc",
+      "storedPath": "source/ReactomePathwaysRelation.txt.gz",
+      "storedSha256": "8902ba05406b59989bd1997677c6b4f037d657f9bbcea4c6cf01370435ba1bf1",
+      "url": "https://reactome.org/download/98/ReactomePathwaysRelation.txt"
+    },
+    {
+      "compression": "gzip",
+      "name": "UniProt2Reactome_All_Levels.txt",
+      "rawBytes": 118295910,
+      "rawSha256": "b56bdfeeece937ff12de31ad637fe4b5443ec091915776044850f4c0f31235fb",
+      "storedPath": "source/UniProt2Reactome_All_Levels.txt.gz",
+      "storedSha256": "42f54a7b12f9601c60b3babc85f71bfc5a9cf5af9b75e452c3d0f6827d02073f",
+      "url": "https://reactome.org/download/98/UniProt2Reactome_All_Levels.txt"
+    },
+    {
+      "compression": "zip",
+      "name": "ReactomePathways.gmt.zip",
+      "rawBytes": 300128,
+      "rawSha256": "6056fcd95dc8f09740c8bb64c2765bea1386ce91b9b19cd10bcd45d30451805c",
+      "storedPath": "source/ReactomePathways.gmt.zip",
+      "storedSha256": "6056fcd95dc8f09740c8bb64c2765bea1386ce91b9b19cd10bcd45d30451805c",
+      "url": "https://reactome.org/download/98/ReactomePathways.gmt.zip"
+    }
+  ],
+  "species": "Homo sapiens"
+}
