@@ -221,21 +221,35 @@ class ReactomeClient:
         return [item for item in payload if isinstance(item, dict)]
 
     def pathway_stats(self, st_id: str) -> dict:
-        """Gene count and child pathway count for one pathway.
+        """Gene count and immediate child pathway count for one pathway.
 
         Reactome already aggregates participants down the hierarchy, so counting
-        the parent is enough. Summing the child counts double counts shared genes:
-        for R-HSA-69620 that is 733 against 271 unique.
+        the parent is enough. Immediate children come from hasEvent in the
+        enhanced record; containedEvents includes events at every depth.
         """
-        events = self.contained_events(st_id)
-        children = [
-            {
-                "stId": event.get("stId"),
-                "name": _strip_markup(event.get("displayName")),
-            }
-            for event in events
-            if event.get("schemaClass") == "Pathway"
-        ]
+        metadata = self._request(f"/ContentService/data/query/enhanced/{st_id}")
+        if not isinstance(metadata, dict):
+            raise ReactomeError(f"unexpected pathway metadata payload for {st_id}")
+        events = metadata.get("hasEvent")
+        if not isinstance(events, list):
+            raise ReactomeError(f"missing hasEvent list for {st_id}")
+
+        children: dict[str, dict] = {}
+        for event in events:
+            if not isinstance(event, dict):
+                raise ReactomeError(f"unexpected event entry in {st_id}")
+            if event.get("schemaClass") != "Pathway":
+                continue
+            child_id = event.get("stId")
+            if not isinstance(child_id, str) or not child_id:
+                raise ReactomeError(f"pathway event without stable id in {st_id}")
+            children.setdefault(
+                child_id,
+                {
+                    "stId": child_id,
+                    "name": _strip_markup(event.get("displayName")),
+                },
+            )
 
         participants = self._request(f"/ContentService/data/participants/{st_id}")
         genes = {
@@ -249,5 +263,5 @@ class ReactomeClient:
             "stId": st_id,
             "genes": len(genes),
             "childPathways": len(children),
-            "childPathwaySample": children[:5],
+            "childPathwaySample": list(children.values())[:5],
         }

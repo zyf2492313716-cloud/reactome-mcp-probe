@@ -23,9 +23,10 @@ How many physical entities take part, how many distinct references they point
 to, and a sample of names.
 
 `pathway_stats(st_id)`
-Gene count (unique UniProt ids) and immediate child pathway count. Reactome
-aggregates participants, so the parent count already covers descendants; summing
-the child counts double counts shared genes.
+Gene count (unique UniProt ids) and immediate child pathway count from the
+pathway's `hasEvent` list. Reactome aggregates participants, so the parent count
+already covers descendants; summing the child counts double counts shared genes.
+`containedEvents` is not used here because it includes events at every depth.
 
 `enrich_pathways(genes, species, top)`
 Over-representation analysis for symbols, UniProt or Reactome ids. Pathways come
@@ -67,8 +68,9 @@ The live suite needs outbound HTTPS to `reactome.org`. It takes a few seconds.
 A captured run against the live service is in [docs/DEMO.md](docs/DEMO.md).
 
 `eval/top_level_counts.json` holds every top-level human pathway with its gene
-and child-pathway counts, generated from release 98. Rebuild it with
-`python eval/build_counts.py` when Reactome cuts a release.
+and immediate child-pathway counts from release 98. `eval/questions.jsonl`
+contains 30 draft evaluation questions over the same release-98 fixture. Rebuild
+the counts with `python eval/build_counts.py` when Reactome cuts a release.
 
 ## Limits
 

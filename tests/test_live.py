@@ -42,4 +42,4 @@ def test_enrichment_finds_pathways(client):
 def test_pathway_stats(client):
     stats = client.pathway_stats("R-HSA-69620")
     assert stats["genes"] > 200
-    assert stats["childPathways"] > 0
+    assert stats["childPathways"] == 3

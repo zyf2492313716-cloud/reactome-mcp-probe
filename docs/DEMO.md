@@ -39,9 +39,11 @@ Captured on 2026-12-09 against the live Reactome service.
 ## pathway_stats("R-HSA-69620")
 
 - genes: 272
-- child pathways: 17
+- immediate child pathways: 3
 - `R-HSA-69615` G1/S DNA Damage Checkpoints
-- `R-HSA-69613` p53-Independent G1/S DNA Damage Checkpoint
-- `R-HSA-69601` Ubiquitin-Mediated Degradation of Phosphorylated Cdc25A
-- `R-HSA-69580` p53-Dependent G1/S DNA damage checkpoint
-- `R-HSA-69563` p53-Dependent G1 DNA Damage Response
+- `R-HSA-69481` G2/M Checkpoints
+- `R-HSA-69618` Mitotic Spindle Checkpoint
+
+The original 2026-12-09 capture reported 17 child pathways because it counted
+every Pathway returned by `containedEvents`, which includes descendants at all
+depths. The direct children come from `hasEvent` in `/data/query/enhanced/{id}`.
